@@ -22,14 +22,14 @@
   "order": 1
  },
  {
-  "id": "s2",
   "title": "Collier Aparajan « Jaipur dentelle »",
   "cat": "Bijoux",
-  "note": "Choker",
-  "price": "",
-  "img": "",
-  "link": "",
+  "price": "125",
+  "img": "photos/s2-1798501412553.jpg",
+  "link": "https://aparanjanparis.com/products/choker-jaipur-dentelle?tw_source=google&tw_adid=781590582183&tw_campaign=13879732023&tw_kwdid=kwd-880981673715&gad_source=1&gad_campaignid=13879732023&gclid=Cj0KCQiArsjZBhCbARIsAIeuNonlDeTDZ9sCd3zuMdC11QSYZy9xzOfDaF7yzld0DSZAu7GLKaLY1yYaAtabEALw_wcB",
+  "note": "Choker, Couleur Or",
   "love": "2",
+  "id": "s2",
   "order": 2
  },
  {
