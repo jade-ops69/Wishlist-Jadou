@@ -44,14 +44,14 @@
   "order": 5
  },
  {
-  "id": "s6",
   "title": "Polaroïd",
   "cat": "Loisirs",
-  "note": "",
   "price": "",
   "img": "",
   "link": "",
-  "love": "2",
+  "note": "",
+  "love": "1",
+  "id": "s6",
   "order": 6
  },
  {
